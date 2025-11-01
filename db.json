@@ -1,0 +1,206 @@
+{
+  "cart": [
+    {
+      "id": "0",
+      "productId": 1,
+      "amount": 4
+    },
+    {
+      "id": "1",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "efad",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "27c5",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "05dc",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "3f19",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "5f88",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "fd33",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "8237",
+      "productId": 2,
+      "amount": 1
+    },
+    {
+      "id": "e65b",
+      "productId": 2,
+      "amount": 1
+    },
+    {
+      "id": "1761",
+      "productId": 2,
+      "amount": 1
+    },
+    {
+      "id": "f883",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "7b36",
+      "productId": 3,
+      "amount": 1
+    },
+    {
+      "id": "87ca",
+      "productId": 3,
+      "amount": 1
+    },
+    {
+      "id": "bfbe",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "1ce6",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "4963",
+      "productId": 1,
+      "amount": 1
+    },
+    {
+      "id": "3e55",
+      "productId": 2,
+      "amount": 1
+    },
+    {
+      "id": "4615",
+      "productId": 4,
+      "amount": 1
+    },
+    {
+      "id": "9aa7",
+      "productId": 3,
+      "amount": 1
+    },
+    {
+      "id": "25f3",
+      "productId": 5,
+      "amount": 1
+    },
+    {
+      "id": "548e",
+      "productId": "1",
+      "amount": 1
+    },
+    {
+      "id": "8f5c",
+      "productId": "2",
+      "amount": 1
+    },
+    {
+      "id": "d05a",
+      "productId": "2",
+      "amount": 1
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Sour Gummies",
+      "brand": "SweetBite",
+      "flavor": "Sour Fruit Mix",
+      "price": 2.99,
+      "currency": "USD",
+      "weight_grams": 150,
+      "in_stock": true,
+      "rating": 4.7,
+      "categories": [
+        "Gummy",
+        "Sour"
+      ],
+      "image_url": "assets/images/sour-gummies.png"
+    },
+    {
+      "id": "2",
+      "name": "Chocolate Truffles",
+      "brand": "CocoaCraft",
+      "flavor": "Dark Chocolate",
+      "price": 5.49,
+      "currency": "USD",
+      "weight_grams": 200,
+      "in_stock": true,
+      "rating": 4.9,
+      "categories": [
+        "Chocolate",
+        "Luxury"
+      ],
+      "image_url": "assets/images/chocolate-truffles.png"
+    },
+    {
+      "id": "3",
+      "name": "Caramel Chews",
+      "brand": "GoldenTreats",
+      "flavor": "Classic Caramel",
+      "price": 3.25,
+      "currency": "USD",
+      "weight_grams": 120,
+      "in_stock": false,
+      "rating": 4.3,
+      "categories": [
+        "Chewy",
+        "Caramel"
+      ],
+      "image_url": "assets/images/caramel-chews.png"
+    },
+    {
+      "id": "4",
+      "name": "Mint Chocolate Squares",
+      "brand": "ChocoMint Co.",
+      "flavor": "Mint Chocolate",
+      "price": 4.15,
+      "currency": "USD",
+      "weight_grams": 180,
+      "in_stock": true,
+      "rating": 4.6,
+      "categories": [
+        "Chocolate",
+        "Mint"
+      ],
+      "image_url": "assets/images/mint-chocolate-squares.png"
+    },
+    {
+      "id": "5",
+      "name": "Lollipop Variety Pack",
+      "brand": "PopJoy",
+      "flavor": "Mixed Fruit",
+      "price": 2.5,
+      "currency": "USD",
+      "weight_grams": 100,
+      "in_stock": true,
+      "rating": 4.4,
+      "categories": [
+        "Hard Candy",
+        "Fruit"
+      ],
+      "image_url": "assets/images/lollipop-pack.png"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+1. install json server:
+npm install json-server --save-dev
+
+2. start json server
+npx json-server --watch db.json --port 3000
+
+2.1 if you want a 4 second delay on page reload
+npx json-server --watch db.json --port 3000 --delay 4000
+npx json-server --watch db.json --port 3000 -d 4000
+
+3. to display json data on backend and run json server press ctrl and click:
+http://localhost:3000/products
+
+4. to start front-end app open another separate terminal from the backend and enter:
+npm run dev
+
+5. open app (App.tsx) by pressing ctrl and clicking:
+http://localhost:5173/
